@@ -1,4 +1,4 @@
-# <span style="text-decoration: underline">Rapport Projet OS 2 :</span>
+# Rapport Projet OS 2 :
 
 * Antoine Geonet 
 * Simon Moers
