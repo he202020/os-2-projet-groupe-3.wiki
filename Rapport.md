@@ -21,6 +21,11 @@
 
 * ### *Lundi 03 octobre :*
 
+* ### *Mercredi 19 octobre :*
+  * Implémentation de la mémoire partagé
+  * Fonction qui fait office de chrono pour une course
+  * Processus parent qui lance (avec fork) des processus enfants représentant chaque voiture
+
 
 #
 
