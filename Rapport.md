@@ -9,7 +9,10 @@
 
 ## 1) Introduction :
 
-[*text*]
+Dans le cadre du cours de Systèmes d'exploitations, nous avons dû créer un logiciel écrit en langage de programmation C et qui doit être exécuté sous Linux.
+Le projet du programme est de confectionner une simulation dynamique et interactive d'une course de Formule 1.
+Ce programme doit être capable de gérer les qualifications, les temps de course, les temps intermédiaires ainsi que les temps finaux et le classement des pilotes en fonction des différents formats de week-end.
+
 
 #
 
