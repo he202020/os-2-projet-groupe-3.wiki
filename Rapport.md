@@ -51,8 +51,10 @@ Celui-ci doit être capable de gérer les qualifications, les temps de course, l
   * Recherche pour la mémoire partagée
 
 ## 4) Difficultés: 
+[*texte à remplacer*]
 
 ## 5) Amélioration possible: 
+[*texte à remplacer*]
 
 ## 6) Conclusion :
 
