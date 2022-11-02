@@ -21,7 +21,10 @@ Celui-ci doit être capable de gérer les qualifications, les temps de course, l
   * Schéma du squelette du projet
 
 *  ### *Executables:*
-  * Main.c
+**Main.c**
+Le « main.c » a comme but le bon démarrage du programme. Celui-ci enregistre tout d'abord le pid principale et crée le pid de chaques voitures.
+Par la suite, défini le status de la course en True.
+
 *  ### *Utilitaires:*
   * Car.h
   * Course.h
