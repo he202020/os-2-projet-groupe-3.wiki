@@ -21,23 +21,31 @@ Celui-ci doit être capable de gérer les qualifications, les temps de course, l
   * Schéma du squelette du projet
 
 *  ### *Executables:*
- **Main.c**  
+ **_Main.c_**  
 
 Le « main.c » a comme but le bon démarrage du programme. Celui-ci enregistre tout d'abord le pid principale et crée le pid de chaques voitures.
 Par la suite, défini le status de la course en True.
 
 *  ### *Utilitaires:*
  **_Car.h_**
+Cet utilitaire défini la structure Car (id, pid, currentS1/S2/S3) et permet la génération d'une voiture de base ainsi que le valeurs par défaut de la voiture afin d'éviter des erreurs. L'affichage des informations de la voiture en temps réel est aussi prise en compte
 
  **_Course.h_**  
+Dans cette partie du programme, définition d'une structure course ou sera implémenter les meilleurs tours par secteur et le meilleur tour.
+Permet aussi la génération et l'affichage de la course en temps réel.
 
  **_NumberUtils.h_**  
+Aide à la concaténation d'un nombre avec une string, la fonction snprintf() dans le fichier strUtils.h demande la taille totale, grace à ces 2 fonctions on peut calculer la taille des nombres
 
  **_Random.h_**  
+Random.h est un fichier utilitaire qui contribue à générer un nombre aléatoire pour les temps de secteurs et le meilleur tour. Grace à la seed on évite que 2 nombres généré en même temps soient les mêmes.
 
  **_SHMUtils.h_**  
+L'utilité de SHMUtils est principalement utiliser pour gérer les différents processus pid. Plusieurs fonction de ce fichier nous serons utiles par la suite tel que createPid  qui va créer tous les processus enfants et en associer un à chaque voiture, clearSHM qui va permettre après avoir attacher un processus dans la mémoire partagée de détacher tous les segments de la SM au processus utilisant cette fonction. L'implémentation des fonctions registerMainPid qui enregistre le pid principale dans la mémoire partagée et getMainPid qui renvoie le pid stocké dans la mémoire partagé sont aussi pris en compte.  Le fait de définir et connaitre le status et l'état de la course en cours est aussi conçu.
+
 
  **_StrUtils.h_**  
+L'utilitaire StrUtils.h permet tout d'abord de convertir un temps en format string "xh ym zs" et le stocke dans un buffer. Ensuite il renvoie la taille que le buffer doit avoir pour utiliser la méthode
 
 
 
