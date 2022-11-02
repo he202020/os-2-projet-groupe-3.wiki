@@ -1,8 +1,8 @@
 # Rapport Projet OS 2 :
 
 * Antoine Geonet
-* Simon Moers
 * Simon Maes
+* Simon Moers
 * Pauline Vanderhulst
 
 #
