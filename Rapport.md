@@ -20,6 +20,16 @@ Celui-ci doit être capable de gérer les qualifications, les temps de course, l
   * Schéma du fonctionnement du projet
   * Schéma du squelette du projet
 
+  * Executables:
+  * Main.c
+  * Utilitaires:
+  * Car.h
+  * Course.h
+  * NumberUtils.h
+  * Random.h
+  * SHMUtils.h
+  * StrUtils.h
+
 
 
 ## 3) Rapports réunions :
