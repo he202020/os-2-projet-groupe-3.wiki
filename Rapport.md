@@ -9,14 +9,20 @@
 
 ## 1) Introduction :
 
-Dans le cadre du cours de Systèmes d'exploitations, nous avons dû créer un logiciel écrit en langage de programmation C et qui doit être exécuté sous Linux.
-Le projet du programme est de confectionner une simulation dynamique et interactive d'une course de Formule 1.
-Ce programme doit être capable de gérer les qualifications, les temps de course, les temps intermédiaires ainsi que les temps finaux et le classement des pilotes en fonction des différents formats de week-end.
+A l'occasion du cours de Systèmes d'exploitations, nous avons eu la chance créer un logiciel écrit en langage de programmation C et qui doit être exécuté sous Linux.
+Le programme aura pour but de confectionner une simulation dynamique et interactive d'une course de Formule 1.
+Celui-ci doit être capable de gérer les qualifications, les temps de course, les temps intermédiaires ainsi que les temps finaux et le classement des pilotes en fonction des différents formats de week-end.
 
 
-#
 
-## 2) Rapports réunions :
+## 2) Analyse du travail: 
+  * plan de l’application (fichiers classe et lancement), découpage en modules (.c .h et spécifications), plan des modules principaux, ….
+  * Schéma du fonctionnement du projet
+  * Schéma du squelette du projet
+
+
+
+## 3) Rapports réunions :
 
 * ### *Lundi 24 septembre :*
   * Implémentation fonction random pour générer les temps
@@ -44,7 +50,11 @@ Ce programme doit être capable de gérer les qualifications, les temps de cours
   * Update du rapport
   * Recherche pour la mémoire partagée
 
-## 3) Conclusion :
+## 4) Difficultés: 
+
+## 5) Amélioration possible: 
+
+## 6) Conclusion :
 
 [*texte à remplacer*]
     
