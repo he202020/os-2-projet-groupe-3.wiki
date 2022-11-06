@@ -86,7 +86,7 @@ L'utilitaire StrUtils.h permet tout d'abord de convertir un temps en format stri
 [*texte à remplacer*]
 
 ## 5) Amélioration possible: 
-[*texte à remplacer*]
+Problème avec array dans la shared mémory
 
 ## 6) Conclusion :
 
