@@ -77,6 +77,11 @@ L'utilitaire StrUtils.h permet tout d'abord de convertir un temps en format stri
   * Update du rapport
   * Recherche pour la mémoire partagée
 
+* ### *Dimanche 6 novembre :*
+  * Réunion discord
+  * avis sur le wiki
+  * gestion de la mémoire partagée
+
 ## 4) Difficultés: 
 [*texte à remplacer*]
 
