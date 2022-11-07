@@ -91,6 +91,7 @@ L'utilitaire StrUtils.h permet tout d'abord de convertir un temps en format stri
 ## 4) Difficultés: 
  * [Antoine] J'ai eu quelques soucis à comprendre le fonctionnement de la mémoire partagée
  * Problèmes avec le tableau dans la mémoire partagée
+ * [Simon] L'inclusion croisée, le fait que plusieurs fichier *.h* dépendent chacun d'entre eux. C'était une difficulté qui m'a pris pas mal de temps avant de la corriger (surtout à se rendre compte de sa présence). 
 
 ## 5) Amélioration possible: 
 
