@@ -83,7 +83,7 @@ L'utilitaire StrUtils.h permet tout d'abord de convertir un temps en format stri
   * gestion de la mémoire partagée
 
 ## 4) Difficultés: 
-[*texte à remplacer*]
+ * [Antoine] J'ai eu quelques soucis à comprendre le fonctionnement de la mémoire partagée
 
 ## 5) Amélioration possible: 
 Problème avec array dans la shared mémory
