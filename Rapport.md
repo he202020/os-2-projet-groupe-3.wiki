@@ -84,9 +84,9 @@ L'utilitaire StrUtils.h permet tout d'abord de convertir un temps en format stri
 
 ## 4) Difficultés: 
  * [Antoine] J'ai eu quelques soucis à comprendre le fonctionnement de la mémoire partagée
+ * Problèmes avec le tableau dans la mémoire partagée
 
 ## 5) Amélioration possible: 
-Problème avec array dans la shared mémory
 
 ## 6) Conclusion :
 
