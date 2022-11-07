@@ -9,7 +9,7 @@
 
 ## 1) Introduction :
 
-Le projet vise à gérer l'intégralité du  week-end du Grand Prix de Formule 1, des essais du vendredi à la course du dimanche, en passant par les essais  et les qualifications le samedi.
+Le projet vise à gérer l'intégralité du week-end du Grand Prix de Formule 1, des essais du vendredi à la course du dimanche, en passant par les éssais  et les qualifications le samedi.
 
 Nous devons créer un logiciel écrit en langage de programmation C et qui doit être exécuté sous Linux.  
 
