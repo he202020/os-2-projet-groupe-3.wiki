@@ -94,6 +94,11 @@ L'utilitaire StrUtils.h permet tout d'abord de convertir un temps en format stri
   * Possibilité de parcourir le moins possible le tableau en mémoire partagé (trop lourd)
   * Pouvoir lire le tableau en mémoire partagée. Le copier en local pour ensuite trier et afficher celui-ci
   * Ajout d'un 22eme processus qui gère le temps
+  * gestion de la mémoire partagée
+
+* ### *Lundi 21 novembre :*
+  * Stockage des données
+  * Spécifications sur le rapport et le rendu du projet finale
 
 ## Difficultés: 
  * [Antoine] J'ai eu quelques soucis à comprendre le fonctionnement de la mémoire partagée
