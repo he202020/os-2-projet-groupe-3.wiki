@@ -16,7 +16,7 @@ Nous devons créer un logiciel écrit en langage de programmation C et qui doit 
 Il y a 20 voitures dans ce grand prix. Le circuit de F1 est divisé en 3 secteurs (S1, S2, S3)
 
 ## 2) Analyse du travail: 
-  * plan de l’application (fichiers classe et lancement), découpage en modules (.c .h et spécifications), plan des modules principaux, ….
+  * plan de l’application (fichiers classe et lancement), découpage en modules (.c .h et spécifications), plan des modules principaux, …. reflection des differents éléments
   * Schéma du fonctionnement du projet
   * Schéma du squelette du projet
 
@@ -47,9 +47,16 @@ L'utilité de SHMUtils est principalement utiliser pour gérer les différents p
  **_StrUtils.h_**  
 L'utilitaire StrUtils.h permet tout d'abord de convertir un temps en format string "xh ym zs" et le stocke dans un buffer. Ensuite il renvoie la taille que le buffer doit avoir pour utiliser la méthode
 
+## 3) Analyse -> tournée programmation, problème (concurrence), solution+justification des choix memoire partagée (solution best S1 S2 et S3, différentes possibilitées) et organisation au niveau du programme (Schema "simplifié"). Choix d'algorithme sémaphore + justifier.
+[*texte à remplacer*]
 
+## 4) Conlusion -> analyser, améliorations possibles
+[*texte à remplacer*]
 
-## 3) Rapports réunions :
+## 5) Conslusion personnelle -> ce qu'on en a pensé (du projet), ce que ca nous a apporté, defauts, probleme de groupe 
+[*texte à remplacer*]
+
+## Rapports réunions :
 
 * ### *Lundi 24 septembre :*
   * Implémentation fonction random pour générer les temps
@@ -88,16 +95,12 @@ L'utilitaire StrUtils.h permet tout d'abord de convertir un temps en format stri
   * Pouvoir lire le tableau en mémoire partagée. Le copier en local pour ensuite trier et afficher celui-ci
   * Ajout d'un 22eme processus qui gère le temps
 
-## 4) Difficultés: 
+## Difficultés: 
  * [Antoine] J'ai eu quelques soucis à comprendre le fonctionnement de la mémoire partagée
  * Problèmes avec le tableau dans la mémoire partagée
  * [Simon] L'inclusion croisée, le fait que plusieurs fichier *.h* dépendent chacun d'entre eux. C'était une difficulté qui m'a pris pas mal de temps avant de la corriger (surtout à se rendre compte de sa présence). 
 
-## 5) Amélioration possible: 
 
-## 6) Conclusion :
-
-[*texte à remplacer*]
     
 
     
