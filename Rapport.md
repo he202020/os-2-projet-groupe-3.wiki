@@ -9,11 +9,9 @@
 
 ## 1) Introduction :
 
-Le projet vise à gérer l'intégralité du week-end du Grand Prix de Formule 1, des essais du vendredi à la course du dimanche, en passant par les éssais  et les qualifications le samedi.
+Le projet vise à simuler une saison d'un championnat de Formule 1. Il simule donc chaque week-end de course, allant des essais jusqu'aux grands prix. Il y un donc aussi un classement général au championnat qui sera mis à jours à chaque fin de week-end. 
 
-Nous devons créer un logiciel écrit en langage de programmation C et qui doit être exécuté sous Linux.  
-
-Il y a 20 voitures dans ce grand prix. Le circuit de F1 est divisé en 3 secteurs (S1, S2, S3)
+Ce programme est écrit C et qui doit être exécuté sous un environnement unix.  
 
 ## 2) Analyse du travail: 
   * plan de l’application (fichiers classe et lancement), découpage en modules (.c .h et spécifications), plan des modules principaux, …. reflection des differents éléments
