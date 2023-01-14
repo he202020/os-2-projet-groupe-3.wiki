@@ -124,7 +124,7 @@ En conclusion, ce projet a présenté certaines difficultés, mais grâce à une
 
 ## 5) Conclusion personnelle
   * Antoine: C'est donc la deuxième fois que je repasse ce projet. J'ai une meilleure compréhension dans le langage de programmation c. Le sujet m'intéresse énormément étant un spectateur friand de forumle 1. Notre groupe était vraiment agréable et même si effectivement on pas tous le même niveau, on essaie au moins de comprendre le fonctionnement du programme. J'ai personnellement pris plus de plaisir que l'année passée car j'ai moins de lacunes en c.
-  * Simon Maes:
+  * Simon Maes: Le projet était un véritable challenge et m'a permis de mieux me familiariser avec le c et même avec la programmation en général. Il y avait une bonne entente dans le groupe ce qui a permis le projet beaucoup chouette à travailler.
   * Simon Moers: La complexité du projet par rapport au projet de l'an passé est bien plus élevée mais le résultat finale est plus ambitieux et satisfaisant. Ce projet m'a obligé a approfondir mes compétences et ma compréhension. En ce qui concerne le travail de groupe, comme dans tout groupe, nos compétences en C varient mais tous les membres du groupe se sont montrés très impliqués et motivés pour atteindre nos objectifs communs.
   * Pauline: 
 
