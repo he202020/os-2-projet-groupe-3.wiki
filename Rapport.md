@@ -16,6 +16,7 @@ Ce programme est écrit C et qui doit être exécuté sous un environnement unix
 ## 2) Analyse du travail
   * plan de l’application (fichiers classe et lancement), découpage en modules (.c .h et spécifications), plan des modules principaux, …. réflection des différents éléments
   * Schéma du fonctionnement du projet
+https://www.figma.com/file/xp5POuxH2QAOZaRyi4AfAC/OS-projet-2?node-id=0%3A1
   * Schéma du squelette du projet
 
 *  ### *Executables:*
