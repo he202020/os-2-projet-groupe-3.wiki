@@ -89,8 +89,7 @@ Stocke le classement des différentes voitures et leurs points pour un championn
  **sos**  
 Fichier shell qui reset l'affichage du terminal pour éviter des bugs
 
-## 3) Analyse -> tournée programmation, problème (concurrence), solution+justification des choix mémoire partagée (solution best S1 S2 et S3, différentes possibilités) et organisation au niveau du programme. Choix d'algorithme sémaphore + justifier.
-Pour le choix de la gestion de la mémoire partagée, nous avons opté pour copier l’entièreté du tableau afin de travailler avec celui-ci en mémoire. 
+## 3) Choix effectués :
 
 Le premier choix à faire était de savoir ce que nous allions mettre dans la mémoire partagée :
 - Le PID du processus principal (*ou MainPID*), afin de savoir à tout moment si le processus courant est le principal
