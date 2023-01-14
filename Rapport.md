@@ -18,24 +18,26 @@ Ce programme est écrit C et qui doit être exécuté sous un environnement unix
 https://www.figma.com/file/xp5POuxH2QAOZaRyi4AfAC/OS-projet-2?node-id=0%3A1
   * Schéma du squelette du projet
 
-Projet 0S 2/
-
-├── lib/
-
-│   ├── Car.h
-│   ├── Championnat.h
-│   ├── Course.h
-│   ├── Displayer.h
-│   ├── EssaiLibre.h
-│   ├── NumberUtils.h
-│   ├── Random.h
-│   ├── SHMUtils.h
-│   ├── Stockage.h
-│   ├── StrUtil.h
-├── main.c
-├── champio
-├── points
-└── sos
+```c
+Projet 0S 2 {
+    lib {
+        Car.h
+        Championnat.h
+        Course.h
+        Displayer.h
+        EssaiLibre.h
+        NumberUtils.h
+        Random.h
+        SHMUtils.h
+        Stockage.h
+        StrUtil.h
+    }
+    main.c
+    champio
+    points
+    sos
+}
+```
 
 *  ### *Executables:*
  **_Main.c_**  
