@@ -14,7 +14,7 @@ Le projet vise à simuler une saison d'un championnat de Formule 1. Il simule do
 Ce programme est écrit C et qui doit être exécuté sous un environnement unix.  
 
 ## 2) Analyse du travail
-  * Schéma du fonctionnement du projet
+  * Schéma du fonctionnement du projet  
 https://www.figma.com/file/xp5POuxH2QAOZaRyi4AfAC/OS-projet-2?node-id=0%3A1
   * Schéma du squelette du projet
 
