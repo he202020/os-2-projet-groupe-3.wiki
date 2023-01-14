@@ -98,6 +98,41 @@ L'utilitaire StrUtils.h permet tout d'abord de convertir un temps en format stri
   * Stockage des données
   * Spécifications sur le rapport et le rendu du projet finale
 
+* ### *Lundi 28 novembre :*
+  * Mise en place d'une idée pour l'affichage
+
+* ### *Samedi 03 décembre:*
+  * Ajout des différentes fonctions afin de gérer les temps par tour, ...
+
+* ### *Mardi 06 décembre:*
+  * Idée pour les sémaphores (si possible) et suggestion algorithme
+
+* ### *Lundi 12 décembre:*
+  * Implémentation d'un fichier championnat (gérer la suite de week-end)
+
+* ### *Lundi 12 décembre:*
+  * Implémentation d'un fichier championnat (gérer la suite de week-end)
+
+* ### *Lundi 19 décembre:*
+  * Les sémaphore pour le projet (pratique)
+
+* ### *Vendredi 6 janvier:*
+  * Premier affichage d'une course avec un X nombre de tours
+  * ncurses
+
+
+* ### *Mardi 10 janvier:*
+  * Recherche pour l'affichage des points a la fin d'un championnat (non fonctionnel)
+
+
+* ### *Vendredi 13 janvier:*
+  * Réglage finale de l'afficheur et des différents week-end
+  * début du classement championnat
+
+
+
+
+
 ## Difficultés: 
  * [Antoine] J'ai eu quelques soucis à comprendre le fonctionnement de la mémoire partagée
  * Problèmes avec le tableau dans la mémoire partagée
