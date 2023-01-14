@@ -45,6 +45,12 @@ L'utilité de SHMUtils est principalement utiliser pour gérer les différents p
  **_StrUtils.h_**  
 L'utilitaire StrUtils.h permet tout d'abord de convertir un temps en format string "xh ym zs" et le stocke dans un buffer. Ensuite il renvoie la taille que le buffer doit avoir pour utiliser la méthode
 
+ **chamio**  
+
+ **points**  
+
+ **sos**  
+
 ## 3) Analyse -> tournée programmation, problème (concurrence), solution+justification des choix mémoire partagée (solution best S1 S2 et S3, différentes possibilités) et organisation au niveau du programme (Schéma "simplifié"). Choix d'algorithme sémaphore + justifier.
 [*texte à remplacer*]
 
