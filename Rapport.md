@@ -71,9 +71,9 @@ En conclusion, ce projet a présenté certaines difficultés, mais grâce à une
    * Simon Moers: Fonctionnement de la mémoire partagée.
 
 *  ### *Améliorations possibles:*
-  * Implémentation du nom des différents pilotes et circuits
-  * Gestion avec sémaphore
-  * Nombre des tours et temps en fonction de la distance des différents cricuits
+   * Implémentation du nom des différents pilotes et circuits
+   * Gestion avec sémaphore
+   * Nombre des tours et temps en fonction de la distance des différents cricuits
 
 ## 5) Conclusion personnelle
   * Antoine:
