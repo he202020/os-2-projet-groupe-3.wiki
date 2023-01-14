@@ -25,7 +25,7 @@ Le « main.c » a comme but le bon démarrage du programme. Celui-ci commence pa
 Il y a ensuite une condition vérifiant si le type de week-end est "classic" ou "special" et agit en conséquence, avec des essais libres, les qualifications et la course finale pour le week-end classique,... Il y a un pointage pour chaque course et le stockage des points est effectué à la fin. Il y a une sortie du programme avec "Plus de week-end" si le type de week-end n'est pas reconnu ou que les week-ends défini sont fini.
 
 *  ### *Utilitaires - lib:*
- **_Car.h_**
+ **_Car.h_**  
 Cet utilitaire défini la structure Car et permet la génération d'une voiture de base ainsi que le valeurs par défaut de la voiture afin d'éviter des erreurs. L'affichage des informations de la voiture en temps réel est aussi prise en compte
 
 Cet utilitaire contient une structure de données "Car" qui représente une voiture dans la simulation de course, elle contient les informations de la voiture comme l'ID, le PID, l'adresse de mémoire partagée, les points, les temps... Cet librairie a aussi des fonctions pour créer une voiture de base, obtenir le temps actuel d'un tour, simuler un tour pour une voiture, afficher les informations d'une voiture, vérifier si une voiture va aux stands, trier les voitures par temps de tour, et des fonctions de comparaison. Des constantes sont présentes pour les temps minimaux et maximaux, le temps passé aux stands, etc. Ces différentes fonctions sont utilisées pour simuler les courses et gérer les informations des voitures.
