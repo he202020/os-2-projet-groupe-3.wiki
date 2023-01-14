@@ -51,9 +51,10 @@ Random.h est un fichier utilitaire qui contribue à générer un nombre aléatoi
 Cette librairie contient des fonctions liées à la mémoire partagée (SHM) et à la création de processus enfants. La fonction createPid() permet de créer des processus enfants et de les associer à chaque voiture de la course. La fonction clearSHM() permet de détacher tous les segments de la mémoire partagée. Tandis que la fonction registerMainPid() permet d'enregistrer le PID principale dans la mémoire partagée. getMainPid() permet de récupérer le PID principale stocké dans la mémoire partagée et setCourseState() permet de définir l'état de la course (en cours ou finie). Il y est aussi présent une fonction getCourseState() qui permet de récupérer l'état de la course. Les fonctions insertCarArray() et getCarArray() permettent d'insérer et de récupérer les informations sur les voitures de la course dans la mémoire partagée. La fonction updateCarInSM() permet de mettre à jour les informations sur une voiture dans la mémoire partagée.
 
  **_Stockage.h_**  
+Stockage.h possède deux fonctions: save() qui lui sauve l'array de voiture dans le fichier FILE_NAME et la fonction load() récupère les numéros de voiture dans le fichier et insère les voitures dans l'array en paramètre.
 
  **_StrUtils.h_**  
-L'utilitaire StrUtils.h permet tout d'abord de convertir un temps en format string "xh ym zs" et le stocke dans un buffer. Ensuite il renvoie la taille que le buffer doit avoir pour utiliser la méthode
+L'utilitaire StrUtils.h permet tout d'abord de convertir un temps en format string "xh ym zs" (timeToStr()) et le stocke dans un buffer. Ensuite il renvoie la taille que le buffer doit avoir pour utiliser la méthode
 
 *  ### *Utilitaires - fichiers:*
  **chamio**  
