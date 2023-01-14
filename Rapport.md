@@ -189,7 +189,7 @@ En conclusion, ce projet a présenté certaines difficultés, mais grâce à une
   * Réglage finale de l'afficheur et des différents week-end
   * début du classement championnat
 
-* ### *Samedi 14 janvier:*
+*  *Samedi 14 janvier:*
   * Stockage des points fonctionnel
   * Affichage classement championnat
   * Finalisation projet
