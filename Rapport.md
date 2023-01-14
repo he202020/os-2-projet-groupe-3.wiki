@@ -49,19 +49,19 @@ Il y a ensuite une condition vérifiant si le type de week-end est "classic" ou 
  **_Car.h_**  
 Cet utilitaire contient une structure de données "Car" qui représente une voiture dans la simulation de course, elle contient les informations de la voiture comme l'ID, le PID, l'adresse de mémoire partagée, les points, les temps... Cet librairie a aussi des fonctions pour créer une voiture de base, obtenir le temps actuel d'un tour, simuler un tour pour une voiture, afficher les informations d'une voiture, vérifier si une voiture va aux stands, trier les voitures par temps de tour, et des fonctions de comparaison. Des constantes sont présentes pour les temps minimaux et maximaux, le temps passé aux stands, etc. Ces différentes fonctions sont utilisées pour simuler les courses et gérer les informations des voitures.
 
- **_Championnat.h_**
+ **_Championship.h_**
 Cette librairie contient des fonctions pour gérer un championnat. La fonction deleteFirstLine() supprime la première ligne du fichier et getWeType() renvoie le type de week-end ('classic' ou 'special') qui se trouve sur la première ligne du fichier. La fonction getSize() renvoie la taille du fichier.
 
- **_Course.h_**  
+ **_RaceUtils.h_**  
 La librairie contient des fonctions relatives à la course de voitures. Il y a une structure de données "Course" qui contient des informations sur les meilleurs temps de chaque tour et de chaque voiture ayant réalisé ces temps. Il y a des fonctions pour initialiser une course, commencer une course, afficher les données de la course dans une fenêtre, et convertir les données de la course en chaîne de caractères pour l'affichage.
 
  **_Displayer.h_**  
 Cette librairie contient des fonctions pour l'affichage d'une interface utilisateur en mode console. display_init() initialise l'interface en désactivant l'affichage du curseur et en créant une fenêtre qui remplit tout l'écran. Les fonctions display_titles() et display_data() permettent d'afficher les titres de colonnes et les données des voitures. Ces fonctions utilisent la librairie ncurses pour gérer l'affichage dans la console.
 
- **_EssaisLibre.h_**  
+ **_TimedRace.h_**  
 La fonction "essaisLibre" est utilisée pour lancer une séance d'essais libres de course de voitures. Elle prend en entrée un tableau de voitures, leur nombre, un booléen pour indiquer s'il y a un bonus de temps pour certaines voitures, et une chaîne de caractères pour indiquer le type de course. Elle utilise les processus pour simuler les tours des voitures et affiche les temps de chaque voiture sur l'écran à chaque tour. Elle met également à jour les meilleurs temps pour chaque secteur de la course et affiche ces informations sur l'écran. Elle se termine en arrêtant l'affichage et en fermant tout les processus en cours d'exécution.
 
- **_CourseSprint.h_**  
+ **_Race.h_**  
 Ce fichier simule une course de voitures de type sprint. Comme pour les essais libres, Il utilise des processus enfants pour simuler les différents tours de chaque voiture, et utilise une mémoire partagée pour stocker les informations sur les voitures et l'état de la course. Il utilise également la bibliothèque ncurses pour afficher les informations sur les voitures et la course à l'écran. La fonction comporte une boucle qui s'exécute tant qu'il y a des voitures qui n'ont pas fini la course. Chaque processus enfant simule un tour de la voiture associée, et met à jour les informations sur la voiture dans la mémoire partagée. Lorsque toutes les voitures ont fini la course, le programme affiche les résultats finaux et se termine.
 
  **_NumberUtils.h_**  
@@ -80,10 +80,10 @@ Stockage.h possède deux fonctions: save() qui lui sauve l'array de voiture dans
 L'utilitaire StrUtils.h permet tout d'abord de convertir un temps en format string "xh ym zs" (timeToStr()) et le stocke dans un buffer. Ensuite il renvoie la taille que le buffer doit avoir pour utiliser la méthode
 
 *  ### *Utilitaires - fichiers:*
- **champio**  
+ **calendar**  
 Defini les différents week-end d'un championnat.
 
- **points**  
+ **ranking**  
 Stocke le classement des différentes voitures et leurs points pour un championnat.
 
  **sos**  
