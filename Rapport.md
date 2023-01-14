@@ -27,8 +27,6 @@ Il y a ensuite une condition vérifiant si le type de week-end est "classic" ou 
 
 *  ### *Utilitaires - lib:*
  **_Car.h_**  
-Cet utilitaire défini la structure Car et permet la génération d'une voiture de base ainsi que le valeurs par défaut de la voiture afin d'éviter des erreurs. L'affichage des informations de la voiture en temps réel est aussi prise en compte
-
 Cet utilitaire contient une structure de données "Car" qui représente une voiture dans la simulation de course, elle contient les informations de la voiture comme l'ID, le PID, l'adresse de mémoire partagée, les points, les temps... Cet librairie a aussi des fonctions pour créer une voiture de base, obtenir le temps actuel d'un tour, simuler un tour pour une voiture, afficher les informations d'une voiture, vérifier si une voiture va aux stands, trier les voitures par temps de tour, et des fonctions de comparaison. Des constantes sont présentes pour les temps minimaux et maximaux, le temps passé aux stands, etc. Ces différentes fonctions sont utilisées pour simuler les courses et gérer les informations des voitures.
 
  **_Championnat.h_**
@@ -38,6 +36,7 @@ Cette librairie contient des fonctions pour gérer un championnat. La fonction d
 La librairie contient des fonctions relatives à la course de voitures. Il y a une structure de données "Course" qui contient des informations sur les meilleurs temps de chaque tour et de chaque voiture ayant réalisé ces temps. Il y a des fonctions pour initialiser une course, commencer une course, afficher les données de la course dans une fenêtre, et convertir les données de la course en chaîne de caractères pour l'affichage.
 
  **_Displayer.h_**  
+Cette librairie contient des fonctions pour l'affichage d'une interface utilisateur en mode console. display_init() initialise l'interface en désactivant l'affichage du curseur et en créant une fenêtre qui remplit tout l'écran. Les fonctions display_titles() et display_data() permettent d'afficher les titres de colonnes et les données des voitures. Ces fonctions utilisent la librairie ncurses pour gérer l'affichage dans la console.
 
  **_EssaisLibre.h_**  
 
