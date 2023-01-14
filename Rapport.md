@@ -7,13 +7,13 @@
 
 #
 
-## 1) Introduction :
+## 1) Introduction
 
 Le projet vise à simuler une saison d'un championnat de Formule 1. Il simule donc chaque week-end de course, allant des essais jusqu'aux grands prix. Il y un donc aussi un classement général au championnat qui sera mis à jours à chaque fin de week-end. 
 
 Ce programme est écrit C et qui doit être exécuté sous un environnement unix.  
 
-## 2) Analyse du travail: 
+## 2) Analyse du travail
   * plan de l’application (fichiers classe et lancement), découpage en modules (.c .h et spécifications), plan des modules principaux, …. réflection des différents éléments
   * Schéma du fonctionnement du projet
   * Schéma du squelette du projet
