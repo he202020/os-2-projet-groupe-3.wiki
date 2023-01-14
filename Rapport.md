@@ -129,6 +129,11 @@ L'utilitaire StrUtils.h permet tout d'abord de convertir un temps en format stri
   * Réglage finale de l'afficheur et des différents week-end
   * début du classement championnat
 
+* ### *Samedi 14 janvier:*
+  * Stockage des points fonctionnel
+  * Affichage classement championnat
+  * Finalisation projet
+
 
 
 
