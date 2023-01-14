@@ -34,8 +34,8 @@ Projet 0S 2 {
         StrUtil.h
     }
     main.c
-    champio
-    points
+    calendar
+    ranking
     sos
 }
 ```
