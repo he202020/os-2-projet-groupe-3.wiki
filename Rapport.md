@@ -15,7 +15,9 @@ Ce programme est écrit C et qui doit être exécuté sous un environnement unix
 
 ## 2) Analyse du travail
   * Schéma du fonctionnement du projet  
-https://www.figma.com/file/xp5POuxH2QAOZaRyi4AfAC/OS-projet-2?node-id=0%3A1
+
+<img width="1744" alt="OS projet 2 (1)" src="https://user-images.githubusercontent.com/94972132/212486065-3a25c929-141c-404f-8f21-0da76abab728.png">
+
   * Schéma du squelette du projet
 
 ```c
