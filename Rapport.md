@@ -42,6 +42,7 @@ La fonction "essaisLibre" est utilisée pour lancer une séance d'essais libres 
 
  **_CourseSprint.h_**  
 
+
  **_NumberUtils.h_**  
 Celui-ci Aide à la concaténation d'un nombre avec une string et gère toutes les fonctionnalités utiles des type "integer".
 
@@ -69,6 +70,7 @@ Fichier shell qui reset l'affichage du terminal pour éviter des bugs
 
 ## 3) Analyse -> tournée programmation, problème (concurrence), solution+justification des choix mémoire partagée (solution best S1 S2 et S3, différentes possibilités) et organisation au niveau du programme. Choix d'algorithme sémaphore + justifier.
 [*texte à remplacer*]
+
 
 ## 4) Conclusion
 *  ### *Conclusion:*
