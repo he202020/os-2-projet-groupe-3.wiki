@@ -67,7 +67,7 @@ Stocke le classement des différentes voitures et leurs points pour un championn
  **sos**  
 Fichier shell qui reset l'affichage du terminal pour éviter des bugs
 
-## 3) Analyse -> tournée programmation, problème (concurrence), solution+justification des choix mémoire partagée (solution best S1 S2 et S3, différentes possibilités) et organisation au niveau du programme (Schéma "simplifié"). Choix d'algorithme sémaphore + justifier.
+## 3) Analyse -> tournée programmation, problème (concurrence), solution+justification des choix mémoire partagée (solution best S1 S2 et S3, différentes possibilités) et organisation au niveau du programme. Choix d'algorithme sémaphore + justifier.
 [*texte à remplacer*]
 
 ## 4) Conclusion
