@@ -92,6 +92,21 @@ Fichier shell qui reset l'affichage du terminal pour éviter des bugs
 ## 3) Analyse -> tournée programmation, problème (concurrence), solution+justification des choix mémoire partagée (solution best S1 S2 et S3, différentes possibilités) et organisation au niveau du programme. Choix d'algorithme sémaphore + justifier.
 Pour le choix de la gestion de la mémoire partagée, nous avons opté pour copier l’entièreté du tableau afin de travailler avec celui-ci en mémoire. 
 
+Le premier choix à faire était de savoir ce que nous allions mettre dans la mémoire partagée :
+- Le PID du processus principal (*ou MainPID*), afin de savoir à tout moment si le processus courant est le principal
+ou pas. 
+- La liste de toutes les structures voiture, afin d'avoir à tout moment les infos sur les voitures.
+- L'état de la source (pour les courses dans le temps), afin que le processus qui s'occupe du temps de la course
+puisse prévenir les autres de l'état de la course.
+- Le nombre de voitures qui ont fini (pour les courses avec des tours) afin de savoir combien de voiture ont terminé
+la course et quand il faut donc l'arrêter.
+
+Pour stocker les points des voitures entre les week-ends, nous avons décidé de stocker ces informations dans un fichier
+afin de pouvoir reprendre un championnat à tout moment
+
+Un championnat se paramètre via un fichier externe aussi. Il faut définir les week-ends dans ce fichier ligne par
+ligne (*classic ou special*). Et lancer le programme à chaque week-end. Cela permet de modifier un championnat en cours
+assez facilement.
 
 ## 4) Conclusion
 *  ### *Conclusion:*
