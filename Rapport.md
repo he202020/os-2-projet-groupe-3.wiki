@@ -58,10 +58,13 @@ L'utilitaire StrUtils.h permet tout d'abord de convertir un temps en format stri
 
 *  ### *Utilitaires - fichiers:*
  **chamio**  
+Defini les différents week-end d'un championnat.
 
  **points**  
+Stocke le classement des différentes voitures et leurs points pour un championnat.
 
  **sos**  
+Fichier shell qui reset l'affichage du terminal pour éviter des bugs
 
 ## 3) Analyse -> tournée programmation, problème (concurrence), solution+justification des choix mémoire partagée (solution best S1 S2 et S3, différentes possibilités) et organisation au niveau du programme (Schéma "simplifié"). Choix d'algorithme sémaphore + justifier.
 [*texte à remplacer*]
