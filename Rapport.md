@@ -118,6 +118,7 @@ En conclusion, ce projet a présenté certaines difficultés, mais grâce à une
    * Antoine: J'ai eu quelques soucis à comprendre le fonctionnement de la mémoire partagée
    * Simon Maes: L'inclusion croisée, le fait que plusieurs fichier *.h* dépendent chacun d'entre eux. C'était une difficulté qui m'a pris pas mal de temps avant de la corriger (surtout à se rendre compte de sa présence). 
    * Simon Moers: Fonctionnement de la mémoire partagée.
+   * Pauline : J'ai eu quelques problèmes à certains moments, de comprendre quelques parties du code. La mémoire partagée m'a paru aussi compliquée
 
 *  ### *Améliorations possibles:*
    * Implémentation du nom des différents pilotes et circuits
@@ -128,7 +129,7 @@ En conclusion, ce projet a présenté certaines difficultés, mais grâce à une
   * Antoine: C'est donc la deuxième fois que je repasse ce projet. J'ai une meilleure compréhension dans le langage de programmation c. Le sujet m'intéresse énormément étant un spectateur friand de forumle 1. Notre groupe était vraiment agréable et même si effectivement on pas tous le même niveau, on essaie au moins de comprendre le fonctionnement du programme. J'ai personnellement pris plus de plaisir que l'année passée car j'ai moins de lacunes en c.
   * Simon Maes: Le projet était un véritable challenge et m'a permis de mieux me familiariser avec le c et même avec la programmation en général. Il y avait une bonne entente dans le groupe ce qui a permis le projet beaucoup chouette à travailler.
   * Simon Moers: La complexité du projet par rapport au projet de l'an passé est bien plus élevée mais le résultat finale est plus ambitieux et satisfaisant. Ce projet m'a obligé a approfondir mes compétences et ma compréhension. En ce qui concerne le travail de groupe, comme dans tout groupe, nos compétences en C varient mais tous les membres du groupe se sont montrés très impliqués et motivés pour atteindre nos objectifs communs.
-  * Pauline: 
+  * Pauline: J'ai trouvé ce projet plus intéressant que celui de première. Je comprend mieux le langage que l'année passée même si j'ai beaucoup de lacunes en C comparé aux autres membres du groupe. J'ai trouvé qu'il y avait une bonne cohésion de groupe, tout le monde était la à chaque cours et on s'appelait souvent.
 
 
 ## Rapports réunion
