@@ -80,7 +80,7 @@ Stockage.h possède deux fonctions: save() qui lui sauve l'array de voiture dans
 L'utilitaire StrUtils.h permet tout d'abord de convertir un temps en format string "xh ym zs" (timeToStr()) et le stocke dans un buffer. Ensuite il renvoie la taille que le buffer doit avoir pour utiliser la méthode
 
 *  ### *Utilitaires - fichiers:*
- **chamio**  
+ **champio**  
 Defini les différents week-end d'un championnat.
 
  **points**  
