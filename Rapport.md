@@ -22,10 +22,11 @@ https://www.figma.com/file/xp5POuxH2QAOZaRyi4AfAC/OS-projet-2?node-id=0%3A1
 Projet 0S 2 {
     lib {
         Car.h
-        Championnat.h
-        Course.h
+        Championship.h
+        Race.h
+        RaceUtils.h
         Displayer.h
-        EssaiLibre.h
+        TimedRace.h
         NumberUtils.h
         Random.h
         SHMUtils.h
