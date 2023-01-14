@@ -62,7 +62,7 @@ Cette librairie contient des fonctions pour l'affichage d'une interface utilisat
 La fonction "essaisLibre" est utilisée pour lancer une séance d'essais libres de course de voitures. Elle prend en entrée un tableau de voitures, leur nombre, un booléen pour indiquer s'il y a un bonus de temps pour certaines voitures, et une chaîne de caractères pour indiquer le type de course. Elle utilise les processus pour simuler les tours des voitures et affiche les temps de chaque voiture sur l'écran à chaque tour. Elle met également à jour les meilleurs temps pour chaque secteur de la course et affiche ces informations sur l'écran. Elle se termine en arrêtant l'affichage et en fermant tout les processus en cours d'exécution.
 
  **_CourseSprint.h_**  
-
+Ce fichier simule une course de voitures de type sprint. Comme pour les essais libres, Il utilise des processus enfants pour simuler les différents tours de chaque voiture, et utilise une mémoire partagée pour stocker les informations sur les voitures et l'état de la course. Il utilise également la bibliothèque ncurses pour afficher les informations sur les voitures et la course à l'écran. La fonction comporte une boucle qui s'exécute tant qu'il y a des voitures qui n'ont pas fini la course. Chaque processus enfant simule un tour de la voiture associée, et met à jour les informations sur la voiture dans la mémoire partagée. Lorsque toutes les voitures ont fini la course, le programme affiche les résultats finaux et se termine.
 
  **_NumberUtils.h_**  
 Celui-ci Aide à la concaténation d'un nombre avec une string et gère toutes les fonctionnalités utiles des type "integer".
