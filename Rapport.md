@@ -114,7 +114,7 @@ En conclusion, ce projet a présenté certaines difficultés, mais grâce à une
   * Pauline: 
 
 
-## Rapports réunions
+## Rapports réunion
 
 * ### *Lundi 24 septembre :*
   * Implémentation fonction random pour générer les temps
