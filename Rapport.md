@@ -40,6 +40,8 @@ Cette librairie contient des fonctions pour l'affichage d'une interface utilisat
  **_EssaisLibre.h_**  
 La fonction "essaisLibre" est utilisée pour lancer une séance d'essais libres de course de voitures. Elle prend en entrée un tableau de voitures, leur nombre, un booléen pour indiquer s'il y a un bonus de temps pour certaines voitures, et une chaîne de caractères pour indiquer le type de course. Elle utilise les processus pour simuler les tours des voitures et affiche les temps de chaque voiture sur l'écran à chaque tour. Elle met également à jour les meilleurs temps pour chaque secteur de la course et affiche ces informations sur l'écran. Elle se termine en arrêtant l'affichage et en fermant tout les processus en cours d'exécution.
 
+ **_CourseSprint.h_**  
+
  **_NumberUtils.h_**  
 Celui-ci Aide à la concaténation d'un nombre avec une string et gère toutes les fonctionnalités utiles des type "integer".
 
