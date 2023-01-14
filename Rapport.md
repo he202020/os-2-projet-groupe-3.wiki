@@ -39,15 +39,16 @@ La librairie contient des fonctions relatives à la course de voitures. Il y a u
 Cette librairie contient des fonctions pour l'affichage d'une interface utilisateur en mode console. display_init() initialise l'interface en désactivant l'affichage du curseur et en créant une fenêtre qui remplit tout l'écran. Les fonctions display_titles() et display_data() permettent d'afficher les titres de colonnes et les données des voitures. Ces fonctions utilisent la librairie ncurses pour gérer l'affichage dans la console.
 
  **_EssaisLibre.h_**  
+La fonction "essaisLibre" est utilisée pour lancer une séance d'essais libres de course de voitures. Elle prend en entrée un tableau de voitures, leur nombre, un booléen pour indiquer s'il y a un bonus de temps pour certaines voitures, et une chaîne de caractères pour indiquer le type de course. Elle utilise les processus pour simuler les tours des voitures et affiche les temps de chaque voiture sur l'écran à chaque tour. Elle met également à jour les meilleurs temps pour chaque secteur de la course et affiche ces informations sur l'écran. Elle se termine en arrêtant l'affichage et en fermant tout les processus en cours d'exécution.
 
  **_NumberUtils.h_**  
-Aide à la concaténation d'un nombre avec une string, la fonction snprintf() dans le fichier strUtils.h demande la taille totale, grâce à ces 2 fonctions on peut calculer la taille des nombres
+Celui-ci Aide à la concaténation d'un nombre avec une string et gère toutes les fonctionnalités utiles des type "integer".
 
  **_Random.h_**  
 Random.h est un fichier utilitaire qui contribue à générer un nombre aléatoire pour les temps de secteurs et le meilleur tour. Grace à la seed on évite que 2 nombres généré en même temps soient les mêmes.
 
  **_SHMUtils.h_**  
-L'utilité de SHMUtils est principalement utiliser pour gérer les différents processus pid. Plusieurs fonction de ce fichier nous serons utiles par la suite tel que createPid  qui va créer tous les processus enfants et en associer un à chaque voiture, clearSHM qui va permettre après avoir attacher un processus dans la mémoire partagée de détacher tous les segments de la SM au processus utilisant cette fonction. L'implémentation des fonctions registerMainPid qui enregistre le pid principale dans la mémoire partagée et getMainPid qui renvoie le pid stocké dans la mémoire partagé sont aussi pris en compte.  Le fait de définir et connaitre le status et l'état de la course en cours est aussi conçu.
+Cette librairie contient des fonctions liées à la mémoire partagée (SHM) et à la création de processus enfants. La fonction createPid() permet de créer des processus enfants et de les associer à chaque voiture de la course. La fonction clearSHM() permet de détacher tous les segments de la mémoire partagée. Tandis que la fonction registerMainPid() permet d'enregistrer le PID principale dans la mémoire partagée. getMainPid() permet de récupérer le PID principale stocké dans la mémoire partagée et setCourseState() permet de définir l'état de la course (en cours ou finie). Il y est aussi présent une fonction getCourseState() qui permet de récupérer l'état de la course. Les fonctions insertCarArray() et getCarArray() permettent d'insérer et de récupérer les informations sur les voitures de la course dans la mémoire partagée. La fonction updateCarInSM() permet de mettre à jour les informations sur une voiture dans la mémoire partagée.
 
  **_Stockage.h_**  
 
