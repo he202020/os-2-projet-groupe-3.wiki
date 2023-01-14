@@ -14,14 +14,14 @@ Le projet vise à simuler une saison d'un championnat de Formule 1. Il simule do
 Ce programme est écrit C et qui doit être exécuté sous un environnement unix.  
 
 ## 2) Analyse du travail: 
-  * plan de l’application (fichiers classe et lancement), découpage en modules (.c .h et spécifications), plan des modules principaux, …. reflection des differents éléments
+  * plan de l’application (fichiers classe et lancement), découpage en modules (.c .h et spécifications), plan des modules principaux, …. réflection des différents éléments
   * Schéma du fonctionnement du projet
   * Schéma du squelette du projet
 
 *  ### *Executables:*
  **_Main.c_**  
 
-Le « main.c » a comme but le bon démarrage du programme. Celui-ci enregistre tout d'abord le pid principale et crée le pid de chaques voitures.
+Le « main.c » a comme but le bon démarrage du programme. Celui-ci enregistre tout d'abord le pid principale et crée le pid de chaque voitures.
 Par la suite, défini le status de la course en True.
 
 *  ### *Utilitaires:*
@@ -33,7 +33,7 @@ Dans cette partie du programme, définition d'une structure course ou sera impl�
 Permet aussi la génération et l'affichage de la course en temps réel.
 
  **_NumberUtils.h_**  
-Aide à la concaténation d'un nombre avec une string, la fonction snprintf() dans le fichier strUtils.h demande la taille totale, grace à ces 2 fonctions on peut calculer la taille des nombres
+Aide à la concaténation d'un nombre avec une string, la fonction snprintf() dans le fichier strUtils.h demande la taille totale, grâce à ces 2 fonctions on peut calculer la taille des nombres
 
  **_Random.h_**  
 Random.h est un fichier utilitaire qui contribue à générer un nombre aléatoire pour les temps de secteurs et le meilleur tour. Grace à la seed on évite que 2 nombres généré en même temps soient les mêmes.
@@ -45,14 +45,29 @@ L'utilité de SHMUtils est principalement utiliser pour gérer les différents p
  **_StrUtils.h_**  
 L'utilitaire StrUtils.h permet tout d'abord de convertir un temps en format string "xh ym zs" et le stocke dans un buffer. Ensuite il renvoie la taille que le buffer doit avoir pour utiliser la méthode
 
-## 3) Analyse -> tournée programmation, problème (concurrence), solution+justification des choix memoire partagée (solution best S1 S2 et S3, différentes possibilitées) et organisation au niveau du programme (Schema "simplifié"). Choix d'algorithme sémaphore + justifier.
+## 3) Analyse -> tournée programmation, problème (concurrence), solution+justification des choix mémoire partagée (solution best S1 S2 et S3, différentes possibilités) et organisation au niveau du programme (Schéma "simplifié"). Choix d'algorithme sémaphore + justifier.
 [*texte à remplacer*]
 
-## 4) Conlusion -> analyser, améliorations possibles
-[*texte à remplacer*]
+## 4) Conclusion
+*  ### *Conclusion:*
+En conclusion, ce projet a présenté certaines difficultés, mais grâce à une bonne planification et un travail en équipe, nous avons finalement été en mesure de proposer une code fonctionnel qui répond à la grande majorité des consignes données. Nous avons appris beaucoup au cours de ce projet, celui-ci nous a permis d'approfondir nos connaissances et les fonctionnalités avancées que peut nous apporte ce langage.
 
-## 5) Conslusion personnelle -> ce qu'on en a pensé (du projet), ce que ca nous a apporté, defauts, probleme de groupe 
-[*texte à remplacer*]
+*  ### *Difficultés rencontrées:*
+   * Antoine: J'ai eu quelques soucis à comprendre le fonctionnement de la mémoire partagée
+   * Simon-ma: L'inclusion croisée, le fait que plusieurs fichier *.h* dépendent chacun d'entre eux. C'était une difficulté qui m'a pris pas mal de temps avant de la corriger (surtout à se rendre compte de sa présence). 
+   * Simon-mo: Fonctionnement de la mémoire partagée.
+
+*  ### *Améliorations possibles:*
+  * Implémentation du nom des différents pilotes et circuits
+  * Gestion avec sémaphore
+  * Nombre des tours et temps en fonction de la distance des différents cricuits
+
+## 5) Conclusion personnelle
+  * Antoine:
+  * Simon-ma:
+  * Simon-mo: "La complexité du projet par rapport au projet de l'an passé est bien plus élevée mais le résultat finale est plus ambitieux et honorable. Ce projet m'a obligé a approfondir mes compétences et ma compréhension. En ce qui concerne le travail de groupe, comme dans tout groupe, nos compétences en C varient mais tous les membres du groupe se sont montrés très impliqués et motivés pour atteindre nos objectifs communs.
+  * Pauline: 
+
 
 ## Rapports réunions :
 
@@ -133,15 +148,6 @@ L'utilitaire StrUtils.h permet tout d'abord de convertir un temps en format stri
   * Stockage des points fonctionnel
   * Affichage classement championnat
   * Finalisation projet
-
-
-
-
-
-## Difficultés: 
- * [Antoine] J'ai eu quelques soucis à comprendre le fonctionnement de la mémoire partagée
- * Problèmes avec le tableau dans la mémoire partagée
- * [Simon] L'inclusion croisée, le fait que plusieurs fichier *.h* dépendent chacun d'entre eux. C'était une difficulté qui m'a pris pas mal de temps avant de la corriger (surtout à se rendre compte de sa présence). 
 
 
     
