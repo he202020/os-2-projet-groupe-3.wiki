@@ -18,6 +18,23 @@ Ce programme est écrit C et qui doit être exécuté sous un environnement unix
 https://www.figma.com/file/xp5POuxH2QAOZaRyi4AfAC/OS-projet-2?node-id=0%3A1
   * Schéma du squelette du projet
 
+./Projet OS 2/
+    main.c
+    champio
+    points
+    sos
+    lib/
+    |   Car.h
+    |   Championnat.h
+    |   Course.h
+    |   Displayer.h
+    |   EssaiLibre.h
+    |   NumberUtils.h
+    |   Random.h
+    |   SHMUtils.h
+    |   Stockage.h
+    |   StrUtil.h
+
 *  ### *Executables:*
  **_Main.c_**  
 Le « main.c » a comme but le bon démarrage du programme. Celui-ci commence par nettoyer la mémoire partagée avec la fonction clearSHM(), enregistrer le PID principal avec registerMainPid(getpid()), créer un tableau de voitures avec Car cars[] et vérifie s'il y a un fichier de stockage de points existant ou non avec access(FILE_POINT, F_OK) == 0 pour charger ou stocker les points de chaque voiture. Ensuite, il lit le type de week-end de course avec getWeType(weType).
