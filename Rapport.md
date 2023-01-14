@@ -24,9 +24,13 @@ Ce programme est écrit C et qui doit être exécuté sous un environnement unix
 Le « main.c » a comme but le bon démarrage du programme. Celui-ci enregistre tout d'abord le pid principale et crée le pid de chaque voitures.
 Par la suite, défini le status de la course en True.
 
+Le « main.c » commence par nettoyer la mémoire partagée avec la fonction clearSHM(), enregistrer le PID principal avec registerMainPid(getpid()), créer un tableau de voitures avec Car cars[] et vérifie s'il y a un fichier de stockage de points existant ou non avec access(FILE_POINT, F_OK) == 0 pour charger ou stocker les points de chaque voiture. Ensuite, il lit le type de week-end de course avec getWeType(weType).
+
+Il y a ensuite une condition vérifiant si le type de week-end est "classic" ou "special" et agit en conséquence, avec des essais libres, les qualifications et la course finale pour le week-end classique,... Il y a un pointage pour chaque course et le stockage des points est effectué à la fin. Il y a une sortie du programme avec "Plus de week-end" si le type de week-end n'est pas reconnu ou que les week-ends défini sont fini.
+
 *  ### *Utilitaires - lib:*
  **_Car.h_**
-Cet utilitaire défini la structure Car (id, pid, currentS1/S2/S3) et permet la génération d'une voiture de base ainsi que le valeurs par défaut de la voiture afin d'éviter des erreurs. L'affichage des informations de la voiture en temps réel est aussi prise en compte
+Cet utilitaire défini la structure Car et permet la génération d'une voiture de base ainsi que le valeurs par défaut de la voiture afin d'éviter des erreurs. L'affichage des informations de la voiture en temps réel est aussi prise en compte
 
  **_Championnat.h_**
 
